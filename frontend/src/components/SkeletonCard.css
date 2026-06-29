@@ -1,0 +1,87 @@
+/* ═══════════════════════════════════
+   SKELETON CARD — Shimmer Loading
+═══════════════════════════════════ */
+
+.skeleton-card {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  background: var(--bg-surface);
+  display: flex;
+  flex-direction: column;
+}
+
+.skeleton-image {
+  width: 100%;
+  height: 220px;
+  border-radius: 0;
+}
+
+.skeleton-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skeleton-tag-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.skeleton-category {
+  height: 22px;
+  width: 70px;
+  border-radius: 50px;
+}
+
+.skeleton-badge {
+  height: 22px;
+  width: 50px;
+  border-radius: 50px;
+}
+
+.skeleton-title {
+  height: 16px;
+  width: 100%;
+  border-radius: 6px;
+}
+
+.skeleton-title-short {
+  height: 16px;
+  width: 60%;
+  border-radius: 6px;
+}
+
+.skeleton-stars {
+  height: 14px;
+  width: 90px;
+  border-radius: 6px;
+}
+
+.skeleton-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.skeleton-price {
+  height: 24px;
+  width: 70px;
+  border-radius: 6px;
+}
+
+.skeleton-stock {
+  height: 20px;
+  width: 60px;
+  border-radius: 50px;
+}
+
+.skeleton-button {
+  height: 42px;
+  width: 100%;
+  border-radius: var(--radius-md);
+  margin-top: 6px;
+}
